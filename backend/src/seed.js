@@ -21,7 +21,7 @@ async function seed() {
     email: "seller@agromart.com",
     passwordHash: sellerPassword,
     role: "farmer",
-    upiId: "farmer@upi"
+    upiId: "santhoshelumalai@okicici"
   });
 
   await User.create({
@@ -76,7 +76,7 @@ async function seed() {
       category: "Fruits",
       quantity: 90,
       location: "Jalgaon",
-      imageUrl: "/uploads/img_1773844065973_a33ae435417c88.jpg",
+      imageUrl: "backend/uploads/img_1773844065973_a33ae435417c88.jpg",
       status: "approved"
     },
     {
